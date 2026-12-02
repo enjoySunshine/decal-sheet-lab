@@ -1,0 +1,33 @@
+{
+  "name": "decal-sheet-lab",
+  "version": "2.1.0",
+  "description": "Six prop decals on a nine by ten sheet.",
+  "main": "index.js",
+  "type": "module",
+  "exports": "./index.js",
+  "types": "index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node test.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "algorithms",
+    "sprites",
+    "bin packing",
+    "geometry",
+    "rectangles"
+  ],
+  "license": "ISC",
+  "devDependencies": {
+    "@mapbox/shelf-pack": "^3.2.0",
+    "bin-pack": "^1.0.2",
+    "eslint": "^9.31.0",
+    "eslint-config-mourner": "^4.0.2",
+    "typescript": "^5.8.3"
+  }
+}
